@@ -1,1 +1,8 @@
-This is an Expo project using TypeScript and Expo Router. Always use npx expo install for new packages and follow feature-based folder organization.
+# Mobile Development Standards (Expo/Android/iOS)
+
+- **Tech Stack**: Use TypeScript, Expo Router, and Tailwind (NativeWind) if applicable.
+- **Platform Parity**: Always consider both iOS and Android. If a feature only works on one, provide a fallback for the other.
+- **Styling**: Prefer `StyleSheet.create` or Tailwind over inline styles. 
+- **Performance**: Use `React.memo` for list items and avoid heavy computations in the render cycle.
+- **Accessibility**: Every interactive element MUST have an `accessibilityLabel` and `accessibilityRole`.
+- **Testing**: Before finalizing code, remind me to check the layout on the Android API 36 emulator and iPhone 16 Pro simulator.
